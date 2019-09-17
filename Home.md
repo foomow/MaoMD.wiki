@@ -1,3 +1,11 @@
-Welcome to the MaoMD wiki!
+# maomdlib Project
 
-click here to -> [Home file make by MaoMD](maomdlib/home.md)
+Version:  Version=1.0.0.0
+
+Culture:  Culture=neutral
+
+PublicKeyToken:  PublicKeyToken=null
+
+| Namespace | 说明 |
+| --- | --- |
+| [maomdlib](maomdlib-home.md) | **请补充** |

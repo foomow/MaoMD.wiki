@@ -1,12 +1,12 @@
 
 
-# [DocMaker](//maomdlib/maomdlib/BC9B1C6394448E583F4CD2EC9CDA8D00.md) Class
+# [DocMaker](maomdlib-DocMaker.md) Class
 
-Namespace: [maomdlib](//maomdlib/maomdlib/home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
 
 Tags:  `TypeDefinition` `Class` `Public` `AutoLayout` `AnsiClass` `SecurityCritical` `Visible`
 
-Inheritance: System.Object -> [maomdlib.DocMaker](//maomdlib/maomdlib/BC9B1C6394448E583F4CD2EC9CDA8D00.md)
+Inheritance: System.Object -> [maomdlib.DocMaker](maomdlib-DocMaker.md)
 
 Usage: 
 
@@ -18,7 +18,7 @@ Summary:
 
 ## Constructors:
 
-### DocMaker ( String dllFile,String xmlFile,String outputDir,String linkRoot,[ILogger](//maomdlib/maomdlib/E5AD0EAD292932F87CE727A672971C4D.md) logger ); 
+### DocMaker ( String dllFile,String xmlFile,String outputDir,Boolean isNoPath = False,String linkRoot,[ILogger](maomdlib-ILogger.md) logger ); 
 
 Summary: 
 
@@ -31,8 +31,9 @@ Parameters:
 | dllFile | String | dll file name |
 | xmlFile | String | xml file name |
 | outputDir | String | out put dir |
+| isNoPath | Boolean | make with path or no |
 | linkRoot | String | md root path |
-| logger | [ILogger](//maomdlib/maomdlib/E5AD0EAD292932F87CE727A672971C4D.md) | logger |
+| logger | [ILogger](maomdlib-ILogger.md) | logger |
 
 ---
 
@@ -46,7 +47,7 @@ Summary:
 
 ---
 
-### private readonly [ILogger](//maomdlib/maomdlib/E5AD0EAD292932F87CE727A672971C4D.md) _logger
+### private readonly [ILogger](maomdlib-ILogger.md) _logger
 
 Summary: 
 
@@ -75,6 +76,10 @@ Summary:
 Summary: 
 
 > out put dir, default is the name of dll file.
+
+---
+
+### private Boolean _isNoPath
 
 ---
 
@@ -112,7 +117,7 @@ Summary:
 
 ## Methods:
 
-### public [MakeResult](//maomdlib/maomdlib/9A62624170BC8FE9FA1F50D305968B93.md) Make (  ); 
+### public [MakeResult](maomdlib-DocMaker-MakeResult.md) Make (  ); 
 
 Summary: 
 
@@ -287,7 +292,7 @@ Returns: node string
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) ReadXmlDocTag ( String nodename,String tag,String name ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) ReadXmlDocTag ( String nodename,String tag,String name ); 
 
 Summary: 
 
@@ -305,7 +310,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeTypeInheritance ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeInheritance ( Type type ); 
 
 Summary: 
 
@@ -321,7 +326,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeTypeAttributes ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeAttributes ( Type type ); 
 
 Summary: 
 
@@ -337,7 +342,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeMemberAttributes ( MemberInfo member ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberAttributes ( MemberInfo member ); 
 
 Summary: 
 
@@ -353,7 +358,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeTypeTags ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeTags ( Type type ); 
 
 Summary: 
 
@@ -369,7 +374,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeTypeShowName ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeShowName ( Type type ); 
 
 Summary: 
 
@@ -385,7 +390,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeTypeUsage ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeUsage ( Type type ); 
 
 Summary: 
 
@@ -401,7 +406,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeMemberUsage ( MemberInfo memberInfo ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberUsage ( MemberInfo memberInfo ); 
 
 Summary: 
 
@@ -449,7 +454,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeMemberContent ( MemberInfo[] members ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberContent ( MemberInfo[] members ); 
 
 Summary: 
 
@@ -465,7 +470,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeParamsTable ( MethodBase method ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeParamsTable ( MethodBase method ); 
 
 Summary: 
 
@@ -481,7 +486,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](//maomdlib/maomdlib/7243400606439B90DC5C908758355CF9.md) MakeArgumentsTable ( TypeInfo ctor ); 
+### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeArgumentsTable ( TypeInfo ctor ); 
 
 Summary: 
 

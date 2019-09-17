@@ -1,8 +1,8 @@
 
 
-# [ILogger](//maomdlib/maomdlib/E5AD0EAD292932F87CE727A672971C4D.md) Interface
+# [ILogger](maomdlib-ILogger.md) Interface
 
-Namespace: [maomdlib](//maomdlib/maomdlib/home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
 
 Tags:  `Interface` `TypeDefinition` `Abstract` `Public` `AutoLayout` `AnsiClass` `SecurityCritical` `Visible`
 
@@ -18,7 +18,7 @@ Summary:
 
 ## Properties:
 
-### [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) MinLogLevel{ get; set; }
+### [LogLevel](maomdlib-LogLevel.md) MinLogLevel{ get; set; }
 
 Summary: 
 

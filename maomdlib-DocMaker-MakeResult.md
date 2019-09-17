@@ -1,12 +1,12 @@
 
 
-# [MakeResult](//maomdlib/maomdlib/9A62624170BC8FE9FA1F50D305968B93.md) Struct
+# [MakeResult](maomdlib-DocMaker-MakeResult.md) Struct
 
-Namespace: [maomdlib](//maomdlib/maomdlib/home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
 
 Tags:  `Nested` `TypeDefinition` `Sealed` `NestedPublic` `LayoutSequential` `AnsiClass` `ValueType` `SecurityCritical` `Visible`
 
-Inheritance: System.Object -> System.ValueType -> [maomdlib.MakeResult](//maomdlib/maomdlib/9A62624170BC8FE9FA1F50D305968B93.md)
+Inheritance: System.Object -> System.ValueType -> [maomdlib.MakeResult](maomdlib-DocMaker-MakeResult.md)
 
 Usage: 
 

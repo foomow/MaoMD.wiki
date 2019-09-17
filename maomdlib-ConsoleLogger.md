@@ -1,12 +1,12 @@
 
 
-# [ConsoleLogger](//maomdlib/maomdlib/22AFFF4B285AE7742BC240696673108C.md) Class
+# [ConsoleLogger](maomdlib-ConsoleLogger.md) Class
 
-Namespace: [maomdlib](//maomdlib/maomdlib/home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
 
 Tags:  `TypeDefinition` `Class` `Public` `AutoLayout` `AnsiClass` `SecurityCritical` `Visible`
 
-Inheritance: System.Object -> [maomdlib.ConsoleLogger](//maomdlib/maomdlib/22AFFF4B285AE7742BC240696673108C.md)
+Inheritance: System.Object -> [maomdlib.ConsoleLogger](maomdlib-ConsoleLogger.md)
 
 Usage: 
 
@@ -18,7 +18,7 @@ Summary:
 
 ## Constructors:
 
-### ConsoleLogger ( [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) minLogLevel = Trace ); 
+### ConsoleLogger ( [LogLevel](maomdlib-LogLevel.md) minLogLevel = Trace ); 
 
 Summary: 
 
@@ -28,13 +28,13 @@ Parameters:
 
 | Name | Type | Summary |
 | --- | --- | --- |
-| minLogLevel | [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) | the minimize level for logging |
+| minLogLevel | [LogLevel](maomdlib-LogLevel.md) | the minimize level for logging |
 
 ---
 
 ## Fields:
 
-### private readonly Queue< [MESSAGE](//maomdlib/maomdlib/90791ED805BD5B00D78527D39D9EF7E4.md) > _messagePool
+### private readonly Queue< [MESSAGE](maomdlib-ConsoleLogger-MESSAGE.md) > _messagePool
 
 Summary: 
 
@@ -58,7 +58,7 @@ Summary:
 
 ---
 
-### private [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) _minLogLevel
+### private [LogLevel](maomdlib-LogLevel.md) _minLogLevel
 
 Summary: 
 
@@ -76,7 +76,7 @@ Summary:
 
 ## Properties:
 
-### [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) MinLogLevel{ get; set; }
+### [LogLevel](maomdlib-LogLevel.md) MinLogLevel{ get; set; }
 
 Summary: 
 
@@ -198,7 +198,7 @@ Returns:
 
 ---
 
-### private Void AddLog ( [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) level,String msg ); 
+### private Void AddLog ( [LogLevel](maomdlib-LogLevel.md) level,String msg ); 
 
 Summary: 
 
@@ -208,7 +208,7 @@ Parameters:
 
 | Name | Type | Summary |
 | --- | --- | --- |
-| level | [LogLevel](//maomdlib/maomdlib/31F085F5C12702593AD0244E0090AF4E.md) | the level |
+| level | [LogLevel](maomdlib-LogLevel.md) | the level |
 | msg | String | message |
 
 Returns: 
