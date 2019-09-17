@@ -1,12 +1,12 @@
 
 
-# [DocMaker](maomdlib-DocMaker.md) Class
+# [DocMaker](maomdlib-DocMaker) Class
 
-Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home)
 
 Tags:  `TypeDefinition` `Class` `Public` `AutoLayout` `AnsiClass` `SecurityCritical` `Visible`
 
-Inheritance: System.Object -> [maomdlib.DocMaker](maomdlib-DocMaker.md)
+Inheritance: System.Object -> [maomdlib.DocMaker](maomdlib-DocMaker)
 
 Usage: 
 
@@ -18,7 +18,7 @@ Summary:
 
 ## Constructors:
 
-### DocMaker ( String dllFile,String xmlFile,String outputDir,Boolean isNoPath = False,String linkRoot,[ILogger](maomdlib-ILogger.md) logger ); 
+### DocMaker ( String dllFile,String xmlFile,String outputDir,Boolean isNoPath = False,String linkRoot,[ILogger](maomdlib-ILogger) logger ); 
 
 Summary: 
 
@@ -31,9 +31,9 @@ Parameters:
 | dllFile | String | dll file name |
 | xmlFile | String | xml file name |
 | outputDir | String | out put dir |
-| isNoPath | Boolean | make with path or no |
+| isNoPath | Boolean | make with path or not |
 | linkRoot | String | md root path |
-| logger | [ILogger](maomdlib-ILogger.md) | logger |
+| logger | [ILogger](maomdlib-ILogger) | logger |
 
 ---
 
@@ -47,7 +47,7 @@ Summary:
 
 ---
 
-### private readonly [ILogger](maomdlib-ILogger.md) _logger
+### private readonly [ILogger](maomdlib-ILogger) _logger
 
 Summary: 
 
@@ -117,7 +117,7 @@ Summary:
 
 ## Methods:
 
-### public [MakeResult](maomdlib-DocMaker-MakeResult.md) Make (  ); 
+### public [MakeResult](maomdlib-DocMaker-MakeResult) Make (  ); 
 
 Summary: 
 
@@ -292,7 +292,7 @@ Returns: node string
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) ReadXmlDocTag ( String nodename,String tag,String name ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) ReadXmlDocTag ( String nodename,String tag,String name ); 
 
 Summary: 
 
@@ -310,7 +310,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeInheritance ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeTypeInheritance ( Type type ); 
 
 Summary: 
 
@@ -326,7 +326,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeAttributes ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeTypeAttributes ( Type type ); 
 
 Summary: 
 
@@ -342,7 +342,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberAttributes ( MemberInfo member ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeMemberAttributes ( MemberInfo member ); 
 
 Summary: 
 
@@ -358,7 +358,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeTags ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeTypeTags ( Type type ); 
 
 Summary: 
 
@@ -374,7 +374,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeShowName ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeTypeShowName ( Type type ); 
 
 Summary: 
 
@@ -390,7 +390,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeTypeUsage ( Type type ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeTypeUsage ( Type type ); 
 
 Summary: 
 
@@ -406,7 +406,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberUsage ( MemberInfo memberInfo ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeMemberUsage ( MemberInfo memberInfo ); 
 
 Summary: 
 
@@ -454,7 +454,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeMemberContent ( MemberInfo[] members ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeMemberContent ( MemberInfo[] members ); 
 
 Summary: 
 
@@ -470,7 +470,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeParamsTable ( MethodBase method ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeParamsTable ( MethodBase method ); 
 
 Summary: 
 
@@ -486,7 +486,7 @@ Returns: content
 
 ---
 
-### private [MarkDownContent](maomdlib-MarkDownContent.md) MakeArgumentsTable ( TypeInfo ctor ); 
+### private [MarkDownContent](maomdlib-MarkDownContent) MakeArgumentsTable ( TypeInfo ctor ); 
 
 Summary: 
 

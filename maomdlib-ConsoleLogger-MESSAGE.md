@@ -1,12 +1,12 @@
 
 
-# [MESSAGE](maomdlib-ConsoleLogger-MESSAGE.md) Struct
+# [MESSAGE](maomdlib-ConsoleLogger-MESSAGE) Struct
 
-Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home)
 
 Tags:  `Nested` `TypeDefinition` `Sealed` `NestedPrivate` `LayoutSequential` `AnsiClass` `ValueType` `SecurityCritical`
 
-Inheritance: System.Object -> System.ValueType -> [maomdlib.MESSAGE](maomdlib-ConsoleLogger-MESSAGE.md)
+Inheritance: System.Object -> System.ValueType -> [maomdlib.MESSAGE](maomdlib-ConsoleLogger-MESSAGE)
 
 Usage: 
 
@@ -14,7 +14,7 @@ Usage:
 
 ## Fields:
 
-### public [LogLevel](maomdlib-LogLevel.md) level
+### public [LogLevel](maomdlib-LogLevel) level
 
 ---
 

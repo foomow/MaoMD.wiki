@@ -1,12 +1,12 @@
 
 
-# [MarkDownContent](maomdlib-MarkDownContent.md) Class
+# [MarkDownContent](maomdlib-MarkDownContent) Class
 
-Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home)
 
 Tags:  `TypeDefinition` `Class` `Public` `AutoLayout` `AnsiClass` `SecurityCritical` `Visible`
 
-Inheritance: System.Object -> [maomdlib.MarkDownContent](maomdlib-MarkDownContent.md)
+Inheritance: System.Object -> [maomdlib.MarkDownContent](maomdlib-MarkDownContent)
 
 Usage: 
 

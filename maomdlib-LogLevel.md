@@ -1,12 +1,12 @@
 
 
-# [LogLevel](maomdlib-LogLevel.md) Enum
+# [LogLevel](maomdlib-LogLevel) Enum
 
-Namespace: [maomdlib](//maomdlib/maomdlib-home.md)
+Namespace: [maomdlib](//maomdlib/maomdlib-home)
 
 Tags:  `TypeDefinition` `Sealed` `Public` `AutoLayout` `AnsiClass` `Enum` `ValueType` `SecurityCritical` `Serializable` `Visible`
 
-Inheritance: System.Object -> System.ValueType -> System.Enum -> [maomdlib.LogLevel](maomdlib-LogLevel.md)
+Inheritance: System.Object -> System.ValueType -> System.Enum -> [maomdlib.LogLevel](maomdlib-LogLevel)
 
 Usage: 
 
@@ -18,7 +18,7 @@ Summary:
 
 ## Fields:
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Trace
+### public const static [LogLevel](maomdlib-LogLevel) Trace
 
 Summary: 
 
@@ -26,7 +26,7 @@ Summary:
 
 ---
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Debug
+### public const static [LogLevel](maomdlib-LogLevel) Debug
 
 Summary: 
 
@@ -34,7 +34,7 @@ Summary:
 
 ---
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Information
+### public const static [LogLevel](maomdlib-LogLevel) Information
 
 Summary: 
 
@@ -42,7 +42,7 @@ Summary:
 
 ---
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Warning
+### public const static [LogLevel](maomdlib-LogLevel) Warning
 
 Summary: 
 
@@ -50,7 +50,7 @@ Summary:
 
 ---
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Error
+### public const static [LogLevel](maomdlib-LogLevel) Error
 
 Summary: 
 
@@ -58,7 +58,7 @@ Summary:
 
 ---
 
-### public const static [LogLevel](maomdlib-LogLevel.md) Critical
+### public const static [LogLevel](maomdlib-LogLevel) Critical
 
 Summary: 
 
